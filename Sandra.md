@@ -1,4 +1,4 @@
 # Sandara
 
-Mijn naam is Sandra. Maar men noemt mij ook wel eens irritant.
+Mijn naam is Sandara. Maar men noemt mij ook wel eens irritant.
 
