@@ -8,3 +8,4 @@
 - [Dyllan](https://github.com/HU-ArvidSmit/ARE-TeamJordy/wiki/Dyllan)
 - [Eva](https://github.com/HU-ArvidSmit/ARE-TeamJordy/wiki/Eva)
 - [Jordy](https://github.com/HU-ArvidSmit/ARE-TeamJordy/wiki/Jordy)
+- [Sandra](https://github.com/HU-ArvidSmit/ARE-TeamJordy/wiki/Sandra)
